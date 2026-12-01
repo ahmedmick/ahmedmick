@@ -178,16 +178,31 @@ A Python implementation and interactive visualization of the **Bat Algorithm**, 
 
 ---
 
-## 🤝 Let's Connect!
-
-I'm always interested in discussing AI, exploring new technologies, sharing knowledge, and collaborating on interesting projects.
+<h2 align="center">🤝 Let's Connect!</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-fathy-69b0441ba/">LinkedIn</a> •
-  <a href="https://github.com/ahmedmick">GitHub</a> •
-  <a href="mailto:ahmedfathy99919@gmail.com">Email</a>
+  I'm always open to discussing <b>Artificial Intelligence, Data Science, and emerging technologies</b>,
+  sharing knowledge, and collaborating on interesting projects.
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-fathy-69b0441ba/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/ahmedmick" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ahmedfathy99919@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://www.youtube.com/channel/UCTYbt-HgRxk3sibK2h9CbZw" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+</p>
+
+<br/>
 
 <p align="center">
   <i>"Turning research and ideas into intelligent solutions."</i>
 </p>
+
