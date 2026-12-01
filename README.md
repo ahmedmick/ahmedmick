@@ -1,10 +1,18 @@
-# 👋 Hi, I'm Ahmed Fathy
+<h1 align="center">👋 Hi, I'm Ahmed Fathy</h1>
 
-### AI Engineer | Data Scientist | Research Enthusiast
+<h3 align="center">AI Engineer | Data Scientist | Research Enthusiast</h3>
 
-MSc Student in Computer Science at **Ain Shams University**.
+<p align="center">
+  MSc Student in Computer Science at <b>Ain Shams University</b>.
+</p>
 
-I build intelligent systems by combining Artificial Intelligence, Data Science, and software engineering. My interests include **Natural Language Processing (NLP), Computer Vision, Large Language Models (LLMs), and AI Agents**.
+<p align="center">
+  I build intelligent systems by combining Artificial Intelligence,
+  Data Science, and software engineering. My interests include
+  <b>Natural Language Processing (NLP), Computer Vision,
+  Large Language Models (LLMs), and AI Agents.</b>
+</p>
+
 
 <p align="center">   
   <a href="https://www.linkedin.com/in/ahmed-fathy-69b0441ba/">     
@@ -38,52 +46,53 @@ I build intelligent systems by combining Artificial Intelligence, Data Science, 
 
 ---
 
+
 ## 🚀 Featured Projects
 
 ### 🤖 [AI Researcher Agent](https://github.com/ahmedmick/AI-Researcher-Agent)
 
-An AI-powered research assistant built from scratch without relying on an agent framework.
+A research assistant that autonomously searches the web, extracts information, and generates evidence-based answers with verifiable citations - built from scratch without relying on an agent framework.
 
-- Performs web searches and retrieves full article content.
-- Generates research-based answers with citations.
-- Implements citation verification against actual search results.
-- Handles API rate limits with retry mechanisms.
-- Supports Arabic output.
+- Integrated web search and article extraction to gather relevant research sources.
+- Generated research-based answers with citations linked to retrieved sources.
+- Implemented citation verification to improve answer reliability.
+- Added retry mechanisms to handle API rate limits and failures.
+- Supported Arabic-language responses.
 
 **Tech Stack:** Python · Gemini API · Tavily · Trafilatura
 
 ### 🔎 [Information Retrieval System](https://github.com/ahmedmick/IR_System_Project)
 
-A desktop application implementing four information retrieval models for searching text documents.
+A desktop search application demonstrating classical information retrieval techniques for efficient text-document retrieval.
 
-- Boolean Retrieval Model.
-- Inverted Index.
-- Positional Index with phrase queries.
-- Vector Space Model.
+- Implemented a Boolean Retrieval Model for term-based searching.
+- Built an Inverted Index to support efficient document lookup.
+- Developed a Positional Index with phrase-query support.
+- Implemented a Vector Space Model for ranked document retrieval.
 
 **Tech Stack:** Python · Information Retrieval · NLP
 
 ### 📊 [Retail Sales Analysis](https://github.com/ahmedmick/Retail-Sales-SQL-PowerBI)
 
-A data analytics project exploring more than one million retail transactions to uncover business insights.
+An end-to-end data analytics project analyzing over one million retail transactions to uncover sales trends and customer behavior.
 
-- Cleaned and processed 1M+ retail transactions using SQL.
-- Analyzed revenue trends and product performance.
-- Investigated customer purchasing behavior using RFM analysis.
-- Developing an interactive Power BI dashboard.
+- Cleaned and transformed **1M+ transaction records** using SQL.
+- Analyzed revenue trends, product performance, and sales patterns.
+- Applied **RFM analysis** to segment customers based on purchasing behavior.
+- Developing an interactive Power BI dashboard to communicate business insights.
 
 **Tech Stack:** PostgreSQL · SQL · Power BI
 
 ### 🦇 [Bat Algorithm & Optimization Visualizer](https://github.com/ahmedmick/Advanced_AI)
 
-An implementation and visualization of the Bat Algorithm, a nature-inspired metaheuristic optimization algorithm.
+A Python implementation and interactive visualization of the **Bat Algorithm**, a nature-inspired metaheuristic optimization technique inspired by bats' echolocation behavior.
 
-- Implements the optimization process using Python.
-- Models bat behavior through frequency, velocity, loudness, and pulse emission rate.
-- Provides an interactive visualization of the optimization process.
-- Explores convergence behavior and optimization performance.
+- Implemented the optimization algorithm using Python.
+- Modeled bat behavior through frequency, velocity, loudness, and pulse emission rate.
+- Developed an interactive visualizer to observe the optimization process across iterations.
+- Explored algorithm convergence and optimization performance.
 
-**Tech Stack:** Python · NumPy · Matplotlib · Optimization Algorithms
+**Tech Stack:** Python · NumPy · Matplotlib · Metaheuristic Optimization
 
 ---
 
@@ -140,17 +149,30 @@ An implementation and visualization of the Bat Algorithm, a nature-inspired meta
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=ahmedmick&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ahmedmick&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+  <img height="180"
+    src="https://github-stats-extended.vercel.app/api?username=ahmedmick&show_icons=true&theme=github_dark&hide_border=true"
+    alt="GitHub Statistics"/>
+  <img height="180"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ahmedmick&layout=compact&theme=github_dark&hide_border=true"
+    alt="Most Used Languages"/>
 </p>
 
 <p align="center">
   <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedmick&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedmick&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
-</p>
+---
+
+## 🐍 Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/ahmedmick/ahmedmick/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/ahmedmick/ahmedmick/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/ahmedmick/ahmedmick/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 ---
 
