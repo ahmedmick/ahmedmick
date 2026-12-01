@@ -74,14 +74,16 @@ A desktop search application demonstrating classical information retrieval techn
 
 ### 📊 [Retail Sales Analysis](https://github.com/ahmedmick/Retail-Sales-SQL-PowerBI)
 
-An end-to-end data analytics project analyzing over one million retail transactions to uncover sales trends and customer behavior.
+An ongoing end-to-end data analytics project analyzing over one million retail transactions to uncover sales trends and customer behavior.
 
 - Cleaned and transformed **1M+ transaction records** using SQL.
 - Analyzed revenue trends, product performance, and sales patterns.
 - Applied **RFM analysis** to segment customers based on purchasing behavior.
-- Developing an interactive Power BI dashboard to communicate business insights.
+- Building an interactive Power BI dashboard to communicate business insights.
 
 **Tech Stack:** PostgreSQL · SQL · Power BI
+
+<sub>🚧 Work in Progress — Dashboard development and project documentation are ongoing.</sub>
 
 ### 🦇 [Bat Algorithm & Optimization Visualizer](https://github.com/ahmedmick/Advanced_AI)
 
