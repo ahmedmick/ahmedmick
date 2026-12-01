@@ -1,19 +1,169 @@
-# 💫 About Me:
-🔭 I’m a Data Scientist who is interested in the NLP and Computer Vision fields, and I want to help others achieve their goals, especially those who need help.<br>🌱 I’m currently learning to build AI Agents<br>💬 Ask me about Python, SQL and Neural Networks
+# 👋 Hi, I'm Ahmed Fathy
 
+### AI Engineer | Data Scientist | Research Enthusiast
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-fathy-69b0441ba/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/channel/UCTYbt-HgRxk3sibK2h9CbZw) 
+MSc Student in Computer Science at **Ain Shams University**.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ahmedmick&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ahmedmick&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedmick&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I build intelligent systems by combining Artificial Intelligence, Data Science, and software engineering. My interests include **Natural Language Processing (NLP), Computer Vision, Large Language Models (LLMs), and AI Agents**.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">   
+  <a href="https://www.linkedin.com/in/ahmed-fathy-69b0441ba/">     
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   
+  </a>   
+  <a href="https://www.youtube.com/channel/UCTYbt-HgRxk3sibK2h9CbZw">     
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>   
+  </a>   <a href="mailto:ahmedfathy99919@gmail.com">     
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   
+  </a> 
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ahmedmick&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## 💫 About Me
+
+- 🎓 Pursuing an MSc in Computer Science at Ain Shams University.
+- 🤖 Interested in developing intelligent systems using Machine Learning and Deep Learning.
+- 🧠 Exploring NLP, Computer Vision, LLMs, and AI Agent architectures.
+- 🔬 Passionate about understanding AI algorithms and implementing research ideas into practical applications.
+- 🌱 Currently exploring RAG architectures and advanced AI-powered applications.
+- 💡 Interested in building technology that solves real-world problems.
+- 🤝 Open to collaborating on AI, Machine Learning, and Data Science projects.
+
+## 🎯 Current Focus
+
+- Building autonomous AI agents and research assistants.
+- Exploring Retrieval-Augmented Generation (RAG) systems.
+- Deepening my understanding of optimization algorithms and computational intelligence.
+- Developing practical applications using modern AI technologies.
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 [AI Researcher Agent](https://github.com/ahmedmick/AI-Researcher-Agent)
+
+An AI-powered research assistant built from scratch without relying on an agent framework.
+
+- Performs web searches and retrieves full article content.
+- Generates research-based answers with citations.
+- Implements citation verification against actual search results.
+- Handles API rate limits with retry mechanisms.
+- Supports Arabic output.
+
+**Tech Stack:** Python · Gemini API · Tavily · Trafilatura
+
+### 🔎 [Information Retrieval System](https://github.com/ahmedmick/IR_System_Project)
+
+A desktop application implementing four information retrieval models for searching text documents.
+
+- Boolean Retrieval Model.
+- Inverted Index.
+- Positional Index with phrase queries.
+- Vector Space Model.
+
+**Tech Stack:** Python · Information Retrieval · NLP
+
+### 📊 [Retail Sales Analysis](https://github.com/ahmedmick/Retail-Sales-SQL-PowerBI)
+
+A data analytics project exploring more than one million retail transactions to uncover business insights.
+
+- Cleaned and processed 1M+ retail transactions using SQL.
+- Analyzed revenue trends and product performance.
+- Investigated customer purchasing behavior using RFM analysis.
+- Developing an interactive Power BI dashboard.
+
+**Tech Stack:** PostgreSQL · SQL · Power BI
+
+### 🦇 [Bat Algorithm & Optimization Visualizer](https://github.com/ahmedmick/Advanced_AI)
+
+An implementation and visualization of the Bat Algorithm, a nature-inspired metaheuristic optimization algorithm.
+
+- Implements the optimization process using Python.
+- Models bat behavior through frequency, velocity, loudness, and pulse emission rate.
+- Provides an interactive visualization of the optimization process.
+- Explores convergence behavior and optimization performance.
+
+**Tech Stack:** Python · NumPy · Matplotlib · Optimization Algorithms
+
+---
+
+## 💻 Technical Skills
+
+### Programming Languages
+
+<p> 
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js" alt="Programming Languages"/> 
+</p>
+
+### Artificial Intelligence & Machine Learning
+
+<p>   
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" alt="AI and ML"/>   
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/> 
+</p>
+
+### Data Science & Analytics
+
+<p>   
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" alt="Data Science"/>   
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/> 
+</p>
+
+### LLMs & AI Ecosystem
+
+<p>   
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>   
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"/>   
+  <img src="https://img.shields.io/badge/Tavily-1A1A1A?style=for-the-badge" alt="Tavily"/> 
+</p>
+
+### Databases
+
+<p>   
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Databases"/> 
+</p>
+
+### Web Development
+
+<p>   
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs" alt="Web Development"/> 
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools"/>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=ahmedmick&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ahmedmick&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+</p>
+
+<p align="center">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedmick&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedmick&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
+</p>
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in discussing AI, exploring new technologies, sharing knowledge, and collaborating on interesting projects.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-fathy-69b0441ba/">LinkedIn</a> •
+  <a href="https://github.com/ahmedmick">GitHub</a> •
+  <a href="mailto:ahmedfathy99919@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <i>"Turning research and ideas into intelligent solutions."</i>
+</p>
